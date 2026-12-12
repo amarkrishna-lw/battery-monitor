@@ -79,3 +79,7 @@ Built-in Device Options**.
 | `power-mode.sh` | Battery saver service. |
 | `install.sh` | Installs/uninstalls the user services and `batreport`. |
 | `systemd/` | `battery-log.timer` (every 2 min) and `power-mode.service`. |
+
+## License
+
+[MIT](LICENSE)
