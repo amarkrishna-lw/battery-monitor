@@ -1,0 +1,6 @@
+[Unit]
+Description=Log battery charge and power draw
+
+[Service]
+Type=oneshot
+ExecStart=%h/battery-monitor/batlog.py log

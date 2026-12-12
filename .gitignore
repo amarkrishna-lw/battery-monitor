@@ -1,0 +1,5 @@
+.state
+.power-mode-saved
+__pycache__/
+battery.csv
+REPORT.md

@@ -1,0 +1,12 @@
+[Unit]
+Description=Automatic battery saver (power profile, brightness, screen blank)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=%h/battery-monitor/power-mode.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=graphical-session.target
